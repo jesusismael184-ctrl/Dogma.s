@@ -1,2 +1,0 @@
-# Dogma.s
-Amgod 
